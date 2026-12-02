@@ -3,7 +3,6 @@ import { useNavigate } from "react-router-dom";
 import Slider from "react-slick"; // install with: npm install react-slick slick-carousel
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import { Link } from "react-router-dom";
 
 import dog1 from "../assets/images/dogs3.jpg";
 import dog2 from "../assets/images/dogs4.jpg";
@@ -12,7 +11,7 @@ import cat2 from "../assets/images/cats2.jpg";
 import pets3 from "../assets/images/pets3.jpg";
 import pets4 from "../assets/images/pets4.jpg";
 
-import "../style/Home.css"
+import "../style/Home.css";
 
 function EntryPage() {
   const navigate = useNavigate();
@@ -23,7 +22,7 @@ function EntryPage() {
     autoplay: true,
     speed: 500,
     slidesToShow: 1,
-    slidesToScroll: 1
+    slidesToScroll: 1,
   };
 
   return (
@@ -31,58 +30,56 @@ function EntryPage() {
       {/* Hero Section */}
       <section className="hero">
         <div className="overlay">
-          
           <h1>Welcome to Pet Adoption</h1>
           <p>Find your forever friend today</p>
           <button onClick={() => navigate("/pets")}>View Pets</button>
         </div>
       </section>
 
-            {/* About Us Section */}
-<section className="about-story-split">
-  {/* Left Half: About Us */}
-  <div className="half about-half">
-    <div className="story-text">
-      <h2>About Us</h2>
-      <p>
-       We are a passionate community dedicated<br/>
-       to connecting pets with loving families.<br/>
-       Our mission is to make adoption simple,<br/>
-       safe, and joyful. With guidance, health<br/>
-       support,and lifelong care, we ensure every<br/>
-       pet finds a home and every family gains a<br/>
-       loyal companion. Together, we build bonds<br/>
-       that inspire compassion and lasting happiness.<br/>
-      </p>
-    </div>
-    <div className="image">
-      <img src={pets2} alt="Our Team" />
-    </div>
-  </div>
+      {/* About Us Section */}
+      <section className="about-story-split">
+        {/* Left Half: About Us */}
+        <div className="half about-half">
+          <div className="story-text">
+            <h2>About Us</h2>
+            <p>
+              We are a passionate community dedicated<br />
+              to connecting pets with loving families.<br />
+              Our mission is to make adoption simple,<br />
+              safe, and joyful. With guidance, health<br />
+              support, and lifelong care, we ensure every<br />
+              pet finds a home and every family gains a<br />
+              loyal companion. Together, we build bonds<br />
+              that inspire compassion and lasting happiness.<br />
+            </p>
+          </div>
+          <div className="image">
+            <img src={pets3} alt="Our Team" />
+          </div>
+        </div>
 
-  {/* Right Half: Our Story */}
-  <div className="half story-half">
-    <div className="about-text">
-      <h2>Our Story</h2>
-      <p>
-       We are a passionate community dedicated<br/>
-       to connecting pets with loving families.<br/>
-       Our mission is to make adoption simple,<br/>
-       safe, and joyful. With guidance, health<br/>
-       support,and lifelong care, we ensure every<br/>
-       pet finds a home and every family gains a<br/>
-       loyal companion. Together, we build bonds<br/>
-       that inspire compassion and lasting happiness.<br/>
-      </p>
-    </div>
-    <div className="image">
-      <img src={pets4} alt="Our Story" />
-    </div>
-  </div>
-</section>
+        {/* Right Half: Our Story */}
+        <div className="half story-half">
+          <div className="about-text">
+            <h2>Our Story</h2>
+            <p>
+              We are a passionate community dedicated<br />
+              to connecting pets with loving families.<br />
+              Our mission is to make adoption simple,<br />
+              safe, and joyful. With guidance, health<br />
+              support, and lifelong care, we ensure every<br />
+              pet finds a home and every family gains a<br />
+              loyal companion. Together, we build bonds<br />
+              that inspire compassion and lasting happiness.<br />
+            </p>
+          </div>
+          <div className="image">
+            <img src={pets4} alt="Our Story" />
+          </div>
+        </div>
+      </section>
 
-
-            {/* Support Cards Section */}
+      {/* Support Cards Section */}
       <section className="support">
         <h2>What We Provide</h2>
         <div className="card-container">
@@ -105,13 +102,13 @@ function EntryPage() {
       <section className="carousel-section">
         <h2> Forever in our hearts ❤️</h2>
         <Slider {...settings}>
-         <div><img src={dog1} alt="Dog" /></div>
-         <div><img src={cat1} alt="Cat" /></div>
-         <div><img src={dog2} alt="Dog" /></div>
-         <div><img src={cat2} alt="Cat" /></div>
+          <div><img src={dog1} alt="Dog" /></div>
+          <div><img src={cat1} alt="Cat" /></div>
+          <div><img src={dog2} alt="Dog" /></div>
+          <div><img src={cat2} alt="Cat" /></div>
         </Slider>
       </section>
-       
+
       {/* About Section */}
       <section className="abouts">
         <h2>Why Choose Us?</h2>
@@ -136,7 +133,6 @@ function EntryPage() {
           </div>
         </div>
       </section>
-
     </div>
   );
 }

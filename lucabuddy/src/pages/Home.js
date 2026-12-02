@@ -9,8 +9,8 @@ import dog1 from "../assets/images/dogs3.jpg";
 import dog2 from "../assets/images/dogs4.jpg";
 import cat1 from "../assets/images/cats1.jpg";
 import cat2 from "../assets/images/cats2.jpg";
-import pets4 from "../assets/images/pets3.jpg";
-import pets2 from "../assets/images/pets2.jpg";
+import pets3 from "../assets/images/pets3.jpg";
+import pets4 from "../assets/images/pets4.jpg";
 
 import "../style/Home.css"
 

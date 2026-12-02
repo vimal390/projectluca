@@ -1,0 +1,33 @@
+.addpet-form {
+  max-width: 500px;
+  margin: 7rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.addpet-form h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.addpet-form input, .addpet-form button, .addpet-form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.addpet-form button {
+  background: #2196f3;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.addpet-form button:hover {
+  background: #1976d2;
+}

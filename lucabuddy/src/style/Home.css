@@ -1,0 +1,206 @@
+
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* stops horizontal scroll */
+}
+
+.home {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+.hero {
+  background: url('../assets/images/pets4.jpg') center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+
+.overlay {
+  background: rgba(0,0,0,0.5);
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  color: white;
+}
+
+.overlay button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: orange;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.carousel-section {
+  max-width: 800px;   /* limit carousel width */
+  margin: 0 auto;     /* center it */
+  text-align: center;
+}
+
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.testimonials {
+  padding: 40px;
+  text-align: center;
+}
+
+.stories {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.storys {
+  background: #fff3e0;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.footer {
+  background: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer .socials a {
+  margin: 0 10px;
+  color: orange;
+  text-decoration: none;
+}
+
+.carousel-section img {
+  width: 450px;
+  height: 300px;
+  object-fit: cover;
+  margin: 0 auto;
+}
+
+
+
+/* Support Cards */
+.support {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  text-align: center;
+}
+
+.support h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #ff6600;
+}
+
+.about-story-split {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.half {
+  flex: 1; /* each half takes 50% */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+/* Left half styling */
+.about-half {
+  background: white;
+}
+
+/* Right half styling */
+.story-half {
+  background: white;
+}
+
+.text {
+  flex: 1;
+  font-size: 1.2rem;
+  line-height: 2.2rem; /* spacing for short lines */
+  color: #333;
+}
+
+.text h2 {
+  margin-bottom: 20px;
+  color: #ff6600;
+}
+
+.image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.image img {
+  max-width: 80%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-story-split {
+    flex-direction: column;
+  }
+  .half {
+    flex-direction: column;
+  }
+}
+
+.abouts {
+  text-align: center;
+}
+
+.about-text p, .story-text p {
+  max-width: 350px;   /* keeps lines short */
+  line-height: 1.6;   /* good spacing */
+  text-align: left;   /* neat alignment */
+  margin: 0 auto;     /* centers block */
+}
+

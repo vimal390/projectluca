@@ -1,0 +1,39 @@
+.register-form {
+  margin-top: 150px;
+  max-width: 400px;
+  margin-left: 550px;
+  background: #fff;
+  padding: 2rem;
+  display: flex;              /* flexbox centering */
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.register-form h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.register-form input, .register-form button {
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.register-form button {
+  background: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-form button:hover {
+  background: #3e8e41;
+}

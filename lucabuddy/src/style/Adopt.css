@@ -1,0 +1,37 @@
+.adopt-page {
+  max-width: 600px;
+  text-align: center;
+  padding-top: 90px;   /* adjust to your navbar height */
+  max-width: 600px;
+  margin: 0 auto;
+  padding-bottom: 90px;
+}
+
+.adopt-img {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.adopt-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.adopt-form input,
+.adopt-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.adopt-form button {
+  padding: 12px;
+  background: orange;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
